@@ -2,12 +2,6 @@
 
 Desktop-first browser-based live vocal processing and karaoke workstation. No build, backend, account or API key required. YouTube playback requires internet access.
 
-## Deploy to GitHub Pages
-1. Extract the ZIP. Create a GitHub repository (e.g. `voice-fx-studio`).
-2. Upload `index.html`, `voicefx-worklet.js`, `.nojekyll`, and optionally this README directly to the repository root. Commit changes on `main`.
-3. Open repository **Settings → Pages → Build and deployment**. Select **Deploy from a branch**, `main`, `/(root)`, then **Save**.
-4. Open the HTTPS URL displayed by GitHub Pages (typically `https://YOUR-USERNAME.github.io/voice-fx-studio/`). Enable HTTPS if the option is available. Allow microphone access in the browser when prompted. Do not use the GitHub file preview as the website.
-
 ## Use
 - Recommended: a current desktop Chrome or Edge browser, microphone, headphones, and an OS that supports the audio devices. Start mic, grant permission, enable speaker/headphones, and keep volume low at first. Headphones prevent acoustic feedback.
 - **Audio source**: independent 0–150% mic gain and mute. The original voice-effect input trim remains separate.
@@ -18,7 +12,6 @@ Desktop-first browser-based live vocal processing and karaoke workstation. No bu
 - **Settings**: select devices where supported. Turn off browser noise suppression before starting the microphone if it harms singing quality.
 
 ## Local use
-Open `index.html` for compatibility-mode audio, or run `START-LOCAL.bat` (requires Python 3) and open `http://localhost:8000`. Use localhost or HTTPS for YouTube (direct file URLs may fail). Keep the worklet file beside index.html. For hosted use there is no need to install Python.
 
 ## Limits and testing
 Pitch correction is basic monophonic DSP; reference voice matching is not AI voice cloning. Hardware quality, permissions, sample rate and latency vary. Some browsers/devices do not expose output selection. YouTube may block embedded playback or require a referrer, network access or a user gesture; the app cannot override these restrictions. Local audio processing stays in the browser; YouTube is an external service. No mobile layout is promised.
